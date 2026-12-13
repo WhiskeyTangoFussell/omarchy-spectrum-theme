@@ -37,6 +37,10 @@ the whole rainbow:
 Active window border: a 45° red → orange → yellow → green → cyan → blue → magenta gradient.
 There are no grey UI accents beyond the surfaces: everything that can be colored is a hue.
 
+`colors.toml` also has an optional `prompt_colors` line: the same wheel, red to magenta, with a softened red `#ff6277`
+in place of `#ff1f3d`. It colors the pills of a powerline shell prompt or status line, left to right. Omarchy itself
+ignores it.
+
 ## Install
 
 ```bash

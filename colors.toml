@@ -45,3 +45,8 @@ matrix_head_color = "#ffffff"
 matrix_tail_colors = "#ff1f3d | #ff7a00 | #ffb000 | #ffee00 | #9dff00 | #00ff4c | #00ffb3 | #00e5ff | #0091ff | #3d4dff | #9b3dff | #ff2bd6"
 matrix_tail_fade = 0.5
 matrix_tail_hue_shift = 6
+
+# Prompt and status line pill colors, left to right (optional; read by a
+# powerline prompt or status line script, ignored by Omarchy itself). The same
+# 12-hue wheel, starting from a softened red instead of the harsh #ff1f3d.
+prompt_colors = "#ff6277 | #ff7a00 | #ffb000 | #ffee00 | #9dff00 | #00ff4c | #00ffb3 | #00e5ff | #0091ff | #3d7bff | #a355ff | #ff2bd6"
